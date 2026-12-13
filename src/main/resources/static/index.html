@@ -1,0 +1,207 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EN AVAN | MURUGAN AI</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HOME PAGE -->
+    <section id="homePage" class="home-page">
+
+        <header class="main-header">
+            <h1>EN AVAN</h1>
+            <p>Choose your companion</p>
+        </header>
+
+        <div class="companion-container">
+
+            <!-- EN AVAN -->
+            <div class="companion-card">
+
+                <div class="profile-image avan-image">
+                    <img src="avan.webp" alt="EN AVAN">
+                </div>
+
+                <h2>EN AVAN</h2>
+
+                <p>
+                    Caring • Romantic • Funny •
+                    Understanding • Dark Romance • Teasing
+                </p>
+
+                <button onclick="openChat('avan')">
+                    Chat with EN AVAN
+                </button>
+
+            </div>
+
+            <!-- MURUGAN -->
+            <div class="companion-card">
+
+                <div class="profile-image murugan-image">
+                    <img src="murugan.webp" alt="MURUGAN">
+                </div>
+
+                <h2>MURUGAN</h2>
+
+                <p>
+                    Caring • Wise • Friendly •
+                    Supportive • Devotional • Protective
+                </p>
+
+                <button onclick="openChat('murugan')">
+                    Chat with MURUGAN
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CHAT PAGE -->
+    <section id="chatPage" class="chat-page hidden">
+
+        <!-- CHAT HEADER -->
+        <header class="chat-header">
+
+            <button class="back-button" onclick="goHome()">
+                ←
+            </button>
+
+            <div id="chatAvatar" class="small-avatar">
+                💗
+            </div>
+
+            <div class="chat-person">
+
+                <h2 id="chatName">EN AVAN</h2>
+
+                <p class="online-status">
+                    <span class="online-dot"></span>
+                    Online
+                </p>
+
+            </div>
+
+            <!-- WALLPAPER BUTTON -->
+            <button
+                type="button"
+                id="wallpaperBtn"
+                class="wallpaper-btn"
+                title="Change Wallpaper">
+
+                🎨
+
+            </button>
+
+        </header>
+
+
+        <!-- WALLPAPER PANEL -->
+        <div id="wallpaperPanel" class="wallpaper-panel hidden">
+
+            <h3>Choose Wallpaper 💗</h3>
+
+            <div class="wallpaper-options">
+
+                <button
+                    type="button"
+                    class="wallpaper-option pink-wallpaper"
+                    data-wallpaper="pink"
+                    title="Pink">
+                </button>
+
+                <button
+                    type="button"
+                    class="wallpaper-option purple-wallpaper"
+                    data-wallpaper="purple"
+                    title="Purple">
+                </button>
+
+                <button
+                    type="button"
+                    class="wallpaper-option dark-wallpaper"
+                    data-wallpaper="dark"
+                    title="Dark">
+                </button>
+
+                <button
+                    type="button"
+                    class="wallpaper-option rose-wallpaper"
+                    data-wallpaper="rose"
+                    title="Rose">
+                </button>
+
+                <button
+                    type="button"
+                    class="wallpaper-option galaxy-wallpaper"
+                    data-wallpaper="galaxy"
+                    title="Galaxy">
+                </button>
+
+            </div>
+
+            <button
+                type="button"
+                id="galleryWallpaperBtn"
+                class="gallery-wallpaper-btn">
+
+                🖼️ Choose from Gallery
+
+            </button>
+
+        </div>
+
+
+        <!-- GALLERY IMAGE INPUT -->
+        <input
+            type="file"
+            id="wallpaperInput"
+            accept="image/*"
+            hidden
+        >
+
+
+        <!-- CHAT MESSAGES -->
+        <div id="messages" class="messages">
+        </div>
+
+
+        <!-- MESSAGE INPUT -->
+        <div class="chat-input-area">
+
+            <input
+                type="text"
+                id="messageInput"
+                placeholder="Type a message..."
+                autocomplete="off"
+            >
+
+            <button
+                type="button"
+                onclick="sendMessage()">
+
+                ➤
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
